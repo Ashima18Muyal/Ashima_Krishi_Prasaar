@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Krishi Prasar</string>
+    <string name="news_api_base_url">https://newsapi.org/v2/</string>
+    <string-array name="news_categories">
+        <item>Agriculture</item>
+        <item>Government Schemes</item>
+        <item>Agri-Tech</item>
+        <item>Rural Development</item>
+        <item>Jobs &amp; Exams</item>
+    </string-array>
+</resources>

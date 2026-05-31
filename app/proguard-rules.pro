@@ -1,0 +1,2 @@
+-keep class com.krishiprasar.data.model.** { *; }
+-keep class com.github.mikephil.charting.** { *; }

@@ -1,0 +1,10 @@
+<resources>
+    <color name="seed_green">#256D1B</color>
+    <color name="leaf_green">#4CAF50</color>
+    <color name="field_green">#DFF3DA</color>
+    <color name="harvest_yellow">#FBC02D</color>
+    <color name="soil_brown">#6D4C41</color>
+    <color name="cream">#FFFBEA</color>
+    <color name="night_surface">#10180F</color>
+    <color name="night_card">#1C261A</color>
+</resources>

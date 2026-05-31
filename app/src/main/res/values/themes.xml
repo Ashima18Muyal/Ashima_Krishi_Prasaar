@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.KrishiPrasar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seed_green</item>
+        <item name="colorSecondary">@color/harvest_yellow</item>
+        <item name="colorTertiary">@color/soil_brown</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+    </style>
+
+    <style name="Theme.KrishiPrasar.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/seed_green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_krishi_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.KrishiPrasar</item>
+    </style>
+</resources>

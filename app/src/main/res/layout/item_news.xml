@@ -1,0 +1,16 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:strokeColor="#22256D1B"
+    app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <ImageView android:id="@+id/newsImage" android:layout_width="match_parent" android:layout_height="160dp" android:background="@color/field_green" android:contentDescription="News image" android:scaleType="centerCrop" />
+        <TextView android:id="@+id/newsCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingTop="12dp" android:paddingEnd="14dp" android:textColor="@color/seed_green" android:textStyle="bold" />
+        <TextView android:id="@+id/newsTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingTop="6dp" android:paddingEnd="14dp" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:id="@+id/newsDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14dp" android:paddingTop="6dp" android:paddingEnd="14dp" />
+        <Button android:id="@+id/readMoreButton" style="@style/Widget.Material3.Button.TextButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_marginBottom="8dp" android:text="Read More" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

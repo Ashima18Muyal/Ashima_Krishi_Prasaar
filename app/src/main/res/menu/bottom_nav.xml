@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment" android:icon="@drawable/ic_home" android:title="Home" />
+    <item android:id="@+id/newsFragment" android:icon="@drawable/ic_news" android:title="News" />
+    <item android:id="@+id/quizFragment" android:icon="@drawable/ic_quiz" android:title="Quiz" />
+    <item android:id="@+id/summaryFragment" android:icon="@drawable/ic_notes" android:title="Notes" />
+    <item android:id="@+id/glossaryFragment" android:icon="@drawable/ic_search" android:title="Glossary" />
+</menu>

@@ -1,0 +1,57 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_field_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Krishi Prasar"
+            android:textColor="@color/seed_green"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Daily agriculture news, exam-ready quizzes, summaries and glossary learning in one place."
+            android:textSize="16sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            app:cardCornerRadius="8dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Today&apos;s Learning" android:textStyle="bold" android:textSize="20sp" />
+                <TextView android:id="@+id/todayBriefText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Fetching today&apos;s brief..." />
+                <Button android:id="@+id/startQuizButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Start Daily Quiz" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:columnCount="2"
+            android:useDefaultMargins="true">
+            <Button android:id="@+id/newsButton" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="News" />
+            <Button android:id="@+id/notesButton" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="Notes" />
+            <Button android:id="@+id/glossaryButton" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="Glossary" />
+            <Button android:id="@+id/adminButton" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="Admin" />
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

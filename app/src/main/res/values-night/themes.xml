@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.KrishiPrasar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/leaf_green</item>
+        <item name="colorSecondary">@color/harvest_yellow</item>
+        <item name="colorTertiary">@color/soil_brown</item>
+        <item name="android:navigationBarColor">@color/night_surface</item>
+    </style>
+</resources>

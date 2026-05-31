@@ -1,0 +1,14 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment" android:name="com.krishiprasar.ui.home.HomeFragment" android:label="Home" />
+    <fragment android:id="@+id/newsFragment" android:name="com.krishiprasar.ui.news.NewsFragment" android:label="News" />
+    <fragment android:id="@+id/quizFragment" android:name="com.krishiprasar.ui.quiz.QuizFragment" android:label="Daily Quiz" />
+    <fragment android:id="@+id/summaryFragment" android:name="com.krishiprasar.ui.summary.SummaryFragment" android:label="Summary Notes" />
+    <fragment android:id="@+id/glossaryFragment" android:name="com.krishiprasar.ui.glossary.GlossaryFragment" android:label="Glossary" />
+    <fragment android:id="@+id/analyticsFragment" android:name="com.krishiprasar.ui.analytics.AnalyticsFragment" android:label="Analytics" />
+    <fragment android:id="@+id/adminLoginFragment" android:name="com.krishiprasar.ui.admin.AdminLoginFragment" android:label="Admin Login" />
+    <fragment android:id="@+id/adminDashboardFragment" android:name="com.krishiprasar.ui.admin.AdminDashboardFragment" android:label="Admin Panel" />
+</navigation>
